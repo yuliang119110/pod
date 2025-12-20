@@ -1,11 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:hive_flutter/hive_flutter.dart';
 import 'services/cache_service.dart';
-import 'views/home_page.dart';
+import 'app/routes/app_pages.dart';
+import 'app/services/note_service.dart';
+import 'app/services/subscription_service.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await Hive.initFlutter();
   await CacheService.initialize();
+  await Get.putAsync(() => NoteService().init());
+  await Get.putAsync(() => SubscriptionService().init());
   runApp(const MyApp());
 }
 
@@ -20,7 +26,8 @@ class MyApp extends StatelessWidget {
         primarySwatch: Colors.blue,
         useMaterial3: true,
       ),
-      home: const HomePage(),
+      initialRoute: AppPages.INITIAL,
+      getPages: AppPages.routes,
     );
   }
 }

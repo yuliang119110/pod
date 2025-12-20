@@ -1,0 +1,116 @@
+{
+  "clips": [
+    {
+      "index": 1,
+      "title": "从幕后到台前：Peter Deng首次公开分享“不能说的真话”",
+      "description": "Peter坦言过去被公司PR束缚，首次在播客中无脚本、无时间压力地深度讲述，强调语言与语境的重要性，并预告将抛出“反直觉”观点。",
+      "start": 0.0,
+      "end": 87.0,
+      "file": "chapters_clips\\01.webm"
+    },
+    {
+      "index": 2,
+      "title": "隐形冠军：他亲手打造了ChatGPT、Instagram、Uber的幕后真相",
+      "description": "主持人用90秒极速回顾Peter履历：Facebook Newsfeed、Messenger独立App、Instagram增长、Uber Pool、ChatGPT Enterprise等，揭示其“最被低估的产品领袖”身份。",
+      "start": 87.0,
+      "end": 175.0,
+      "file": "chapters_clips\\02.webm"
+    },
+    {
+      "index": 3,
+      "title": "AGI不会拯救世界：为什么技术突破只是必要而非充分条件",
+      "description": "Peter提出反共识：AGI只是“新能源”，真正的价值仍需无数创业者“hustle”将其转化为人类愿意用的产品；技术史证明，人类会与工具共进化。",
+      "start": 175.0,
+      "end": 510.0,
+      "file": "chapters_clips\\03.webm"
+    },
+    {
+      "index": 4,
+      "title": "教育将被重写：9岁儿子用GPT造“全字母句”的震撼实验",
+      "description": null,
+      "start": 510.0,
+      "end": 956.0,
+      "file": "chapters_clips\\04.webm"
+    },
+    {
+      "index": 5,
+      "title": "语言即思维：为什么产品经理必须像诗人一样选词",
+      "description": "引述斯坦福Herbert Clark“语言塑造思维”理论，Peter分享自己如何花数小时打磨20个字的幻灯片，并警示错误用词会在组织内产生指数级误导。",
+      "start": 956.0,
+      "end": 1213.0,
+      "file": "chapters_clips\\05.webm"
+    },
+    {
+      "index": 6,
+      "title": "反直觉一击：Uber教会我“产品本身有时毫不重要”",
+      "description": "Peter复盘Uber核心发现：用户感知的“产品”其实是价格与ETA，而非App像素；提醒B2B创业者，商业模型与运营效率往往比功能更能决定生死。",
+      "start": 1213.0,
+      "end": 1496.0,
+      "file": "chapters_clips\\06.webm"
+    },
+    {
+      "index": 7,
+      "title": "没有技术突破也能赢：Facebook、Instagram、Uber的共同秘密",
+      "description": "拆解三大案例：它们均未发明底层技术，而是把现有积木（GPS、数据库、相机）用极致产品品味与运营执行力拼成巨头，强调“品味+迭代”才是护城河。",
+      "start": 1496.0,
+      "end": 1656.0,
+      "file": "chapters_clips\\07.webm"
+    },
+    {
+      "index": 8,
+      "title": "AI创业护城河：数据飞轮×垂直工作流×产品工艺",
+      "description": "给出AI时代创业公式：1) 用独特数据启动并持续放大飞轮；2) 深扎垂直场景工作流；3) 以极致产品工艺突破分发壁垒。Cursor、Windsurf等为例。",
+      "start": 1656.0,
+      "end": 2040.0,
+      "file": "chapters_clips\\08.webm"
+    },
+    {
+      "index": 9,
+      "title": "从1到100的火箭阶段：先慢后快的系统思维",
+      "description": "Peter用“火箭G力”类比：找到PMF后，必须提前规划系统架构（如Newsfeed信息架构、Uber全球上下车抽象），才能支撑10倍速增长而不崩。",
+      "start": 2040.0,
+      "end": 2552.0,
+      "file": "chapters_clips\\09.webm"
+    },
+    {
+      "index": 10,
+      "title": "增长团队不是增长黑客：它是公司最早的“仪表盘”",
+      "description": "揭示“先建增长团队”的真正价值：不是为了拉新，而是逼团队补齐日志、实验、指标体系，把混沌业务变成可测量、可迭代的科学系统。",
+      "start": 2552.0,
+      "end": 2832.0,
+      "file": "chapters_clips\\10.webm"
+    },
+    {
+      "index": 11,
+      "title": "团队即产品：用“复仇者联盟”思维招聘",
+      "description": "Peter分享组建“超能力互补”团队的方法：刻意寻找在增长、设计、商业、平台、算法五维上各spike的人才，并让对立视角健康碰撞。",
+      "start": 2832.0,
+      "end": 2949.0,
+      "file": "chapters_clips\\11.webm"
+    },
+    {
+      "index": 12,
+      "title": "五大PM原型：你属于哪一类？",
+      "description": "首次公开Uber内部总结的5类PM：Consumer、Growth、Business/GMP、Platform、Research（AI时代升级版），并建议用“主型+副型”理解自己与候选人。",
+      "start": 2949.0,
+      "end": 3528.0,
+      "file": "chapters_clips\\12.webm"
+    },
+    {
+      "index": 13,
+      "title": "6个月反向面试：如果我还告诉你做什么，我就招错了人",
+      "description": "Peter的核心招聘准则：以“6个月后由你告诉我下一步”为北极星，倒逼自己保持高门槛，同时为候选人设定清晰的成长坐标系。",
+      "start": 3528.0,
+      "end": 3884.0,
+      "file": "chapters_clips\\13.webm"
+    },
+    {
+      "index": 14,
+      "title": "终极过滤器：只招“成长型思维”",
+      "description": "作为终面官，Peter不聊产品、设计、数据，只测“growth mindset”；分享曾踩坑经历，并断言这是所有元能力的元能力。",
+      "start": 3884.0,
+      "end": 4254.0,
+      "file": "chapters_clips\\14.webm"
+    }
+  ]
+}
